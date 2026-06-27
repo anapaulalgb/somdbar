@@ -1,7 +1,3 @@
-// ============================================
-// SOM D'BAR — script.js
-// ============================================
-
 // ---- HEADER SCROLL ----
 const header = document.getElementById('header');
 window.addEventListener('scroll', () => {
